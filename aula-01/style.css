@@ -1,0 +1,17 @@
+h1{
+            background-color: lightsalmon;
+            color: red;
+        }
+
+        .card{
+            background-color: black;
+            color: white;
+
+            margin: 10px 5px 3px 2px;
+            border: 2px solid red;
+            padding: 15px;
+        }
+
+        #card-1 div p {
+            color:#dc8b11;
+        }
