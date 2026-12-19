@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+}
+
+.caixa{
+
+    width: 200px;
+    height: 200px;
+
+    background-color: aqua;
+
+    border: 1px solid black;
+
+    margin: 5px 3px 2px 5px;
+
+    padding: 5px;
+
+    box-shadow: 2px 2px 3px rgba(0, 0, 0, 0.302);
+}
+
+span{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 12px;
+    font-weight: ;
+    font-style: ;
+}
