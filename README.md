@@ -15,7 +15,7 @@ etapa-XX-nome/
 | Etapa | Tema | Status |
 |-------|------|--------|
 | 01 | [Básico: tags, semântica, CSS inicial, seletores, cores](etapa-01-basico/README.md) | ✅ pronta |
-| 02 | Box model: border, width, height, padding, margin, unidades, variáveis | ⏳ |
+| 02 | [Box model: border, width, height, padding, margin, unidades, variáveis](etapa-02-box-model/README.md) | ✅ pronta |
 | 03 | Display: flex | ⏳ |
 | 04 | Display: grid | ⏳ |
 | 05 | Position | ⏳ |
